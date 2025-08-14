@@ -42,7 +42,7 @@ export function FeaturesSection() {
             Tính năng nổi bật
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            FPT Bee Bot được trang bị những tính năng thông minh nhất để hỗ trợ bạn trong quá trình tìm hiểu và đăng ký học tại FPT
+            Bee FPoly được trang bị những tính năng thông minh nhất để hỗ trợ bạn trong quá trình tìm hiểu và đăng ký học tại FPT
           </p>
         </div>
         

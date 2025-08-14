@@ -106,7 +106,7 @@ export function FloatingMessenger() {
                 <MessageCircle className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="font-semibold">FPT Bee Bot</h3>
+                <h3 className="font-semibold">Bee FPoly</h3>
                 <p className="text-xs opacity-90">Tư vấn tuyển sinh 24/7</p>
               </div>
             </div>
@@ -157,7 +157,7 @@ export function FloatingMessenger() {
               {[
                 'Tư vấn ngành học phù hợp',
                 'Hỏi về học phí và học bổng',
-                'Quy trình nhập học 2024',
+                'Quy trình nhập học 2025',
                 'Cơ sở vật chất trường',
                 'Cơ hội việc làm sau tốt nghiệp'
               ].map((template, index) => (
@@ -177,11 +177,11 @@ export function FloatingMessenger() {
             <div className="text-xs text-gray-600 space-y-1">
               <div className="flex items-center space-x-2">
                 <Phone className="w-3 h-3" />
-                <span>024 7300 1866</span>
+                <span>0775 275 423</span>
               </div>
               <div className="flex items-center space-x-2">
                 <Mail className="w-3 h-3" />
-                <span>caodang@fpt.edu.vn</span>
+                <span>beefpoly@gmail.com</span>
               </div>
               <p className="text-orange-600 font-medium">Tư vấn 24/7 - Miễn phí</p>
             </div>

@@ -14,7 +14,7 @@ export function Header({ onPrivacyClick }: HeaderProps) {
           <div className="flex items-center space-x-3">
             <FPTLogo size="md" />
             <div>
-              <h1 className="text-xl font-bold text-orange-600">FPT Bee Bot</h1>
+              <h1 className="text-xl font-bold text-orange-600">Bee FPoly</h1>
               <p className="text-sm text-gray-600">Tư vấn tuyển sinh thông minh</p>
             </div>
           </div>

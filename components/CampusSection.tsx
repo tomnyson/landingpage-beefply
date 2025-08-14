@@ -7,8 +7,7 @@ export function CampusSection() {
   const campuses = [
     {
       name: "Cơ sở Hà Nội",
-      address: "VPTS: Công Ứng, Tòa nhà FPT Polytechnic, 13 Trịnh Văn Bô, Phường Xuân Phương, TP Hà Nội",
-      address2: "Km12 Cầu Diễn, Phường Phúc Diễn, TP Hà Nội"
+      address: "VPTS: Cổng Ong, Tòa nhà FPT Polytechnic, 13 Trịnh Văn Bô, Phường Xuân Phương, TP Hà Nội",
     },
     {
       name: "Cơ sở Thái Nguyên",
@@ -28,11 +27,11 @@ export function CampusSection() {
     },
     {
       name: "Cơ sở Hồ Chí Minh",
-      address: "VPTS: Tòa nhà QTSC9 (Toà T), đường Tô Ký, Phường Trung Mỹ Tây, TP HCM"
+      address: "VPTS Tòa nhà QTSC9 (Toà T), đường Tô Ký, Phường Trung Mỹ Tây, TP HCM"
     },
     {
       name: "Cơ sở Đà Nẵng",
-      address: "VPTS: 219 Nguyễn Sinh Sắc, Phường Hòa Khánh, TP Đà Nẵng"
+      address: "VPTS 219 Nguyễn Sinh Sắc, Phường Hòa Khánh, TP Đà Nẵng"
     },
     {
       name: "Cơ sở Quy Nhơn",
@@ -44,15 +43,11 @@ export function CampusSection() {
     },
     {
       name: "Cơ sở Đồng Nai",
-      address: "VPTS: 92/10 Đồng Khởi, Phường Tân Phong, TP Biên Hòa, Tỉnh Đồng Nai"
+      address: "VPTS 92/10 Đồng Khởi, Phường Tân Phong, TP Biên Hòa, Tỉnh Đồng Nai"
     },
     {
       name: "Cơ sở Cần Thơ",
-      address: "VPTS: FPT Polytechnic Cần Thơ, 600 Nguyễn Văn Cừ, An Bình, Ninh Kiều, Cần Thơ"
-    },
-    {
-      name: "Cơ sở Nha Trang",
-      address: "VPTS: 57 Nguyễn Đình Chiểu, Phường Vĩnh Nguyên, TP Nha Trang, Tỉnh Khánh Hòa"
+      address: "VPTS FPT Polytechnic Cần Thơ, 600 Nguyễn Văn Cừ, An Bình, Ninh Kiều, Cần Thơ"
     }
   ];
 
@@ -89,7 +84,7 @@ export function CampusSection() {
             Hệ thống cơ sở toàn quốc
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Với 12 cơ sở trên toàn quốc, FPT Polytechnic luôn gần gũi và sẵn sàng đồng hành cùng bạn trong hành trình học tập
+            Với 11 cơ sở trên toàn quốc, FPT Polytechnic luôn gần gũi và sẵn sàng đồng hành cùng bạn trong hành trình học tập
           </p>
         </div>
 

@@ -45,7 +45,7 @@ export function Privacy({ onBack }: PrivacyProps) {
 
           <div className="space-y-4 mb-8">
             <p><strong>Phiên bản:</strong> 1.0.1</p>
-            <p><strong>Ngày cập nhật:</strong> [Nhập ngày cập nhật]</p>
+            <p><strong>Ngày cập nhật:</strong> [14/08/2025]</p>
             <p><strong>Webhook URL:</strong> <code className="bg-gray-100 px-2 py-1 rounded text-sm font-mono">https://n8n.beefpoly.com/webhook/6b55bf72-da0c-4ddc-bb5f-a984e358b44d</code></p>
           </div>
 
@@ -95,11 +95,14 @@ export function Privacy({ onBack }: PrivacyProps) {
               <ul className="list-disc list-inside space-y-2 text-gray-700 ml-4">
                 <li>
                   <strong>Email:</strong>{' '}
-                  <a href="mailto:caodang@fpt.edu.vn" className="text-orange-600 hover:text-orange-700 underline">
-                   caodang@fpt.edu.vn
+                  <a href="mailto:beefpoly@gmail.com" className="text-orange-600 hover:text-orange-700 underline">
+                   beefpoly@gmail.com
                   </a>
                 </li>
-                <li><strong>Đơn vị phụ trách:</strong> caodang@fpt.edu.vn</li>
+                <li><strong>Đơn vị phụ trách:</strong> beefpoly@gmail.com</li>
+                <li>
+                  <strong>Hotline:</strong> 0775 275 423
+                </li>
               </ul>
             </section>
 

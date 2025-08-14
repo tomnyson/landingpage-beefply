@@ -16,7 +16,7 @@ export function FPTLogo({ className = "", size = 'md' }: FPTLogoProps) {
   return (
     <ImageWithFallback
       src="https://cdn.haitrieu.com/wp-content/uploads/2023/05/Logo-Truong-Cao-dang-FPT-Polytechnic.png"
-      alt="Logo Trường Cao đẳng FPT Polytechnic"
+      alt="Logo Trường Cao đẳng FPT Polytechnic Polytechnic"
       className={`${sizeClasses[size]} ${className}`}
     />
   );

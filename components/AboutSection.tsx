@@ -2,10 +2,10 @@ import { Award, Users, BookOpen, Briefcase } from 'lucide-react';
 
 export function AboutSection() {
   const stats = [
-    { icon: Award, number: "25+", label: "Năm kinh nghiệm" },
-    { icon: Users, number: "50,000+", label: "Sinh viên đã tốt nghiệp" },
-    { icon: BookOpen, number: "30+", label: "Chương trình đào tạo" },
-    { icon: Briefcase, number: "85%", label: "Tỷ lệ có việc làm" }
+    { icon: Award, number: "97,7%", label: "Sinh viên có việc làm" },
+    { icon: Users, number: "2000+", label: "Doanh nghiệp đối tác" },
+    { icon: BookOpen, number: "40.000", label: "Sinh viên & Cựu sinh viên" },
+    { icon: Briefcase, number: "11 Cơ sở ", label: "Đào tạo toàn quốc" }
   ];
 
   return (
@@ -14,30 +14,28 @@ export function AboutSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Về Cao đẳng FPT
+              Về Cao đẳng FPT Polytechnic
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              Cao đẳng FPT là một trong những cơ sở giáo dục hàng đầu Việt Nam trong lĩnh vực 
-              công nghệ thông tin, kinh doanh và thiết kế. Với hơn 25 năm kinh nghiệm, chúng tôi 
-              tự hào đào tạo những thế hệ kỹ sư tài năng phục vụ cho sự phát triển của đất nước.
+              Trường Cao đẳng FPT Polytechnic là trường đào tạo trong lòng doanh nghiệp với đa ngành nghề, đa lĩnh vực. FPT Polytechnic ra đời với mong muốn đem đến cho người học những giá trị đào tạo thực tế đúng với triết lý “Thực học – Thực nghiệp
             </p>
             
             <div className="space-y-4 mb-8">
               <div className="flex items-start space-x-3">
                 <div className="w-2 h-2 bg-orange-600 rounded-full mt-2"></div>
-                <p className="text-gray-600">Chương trình đào tạo theo chuẩn quốc tế</p>
+                <p className="text-gray-600">Ngành học đa dạng, bám sát thị trường</p>
               </div>
               <div className="flex items-start space-x-3">
                 <div className="w-2 h-2 bg-orange-600 rounded-full mt-2"></div>
-                <p className="text-gray-600">Đội ngũ giảng viên giàu kinh nghiệm thực tế</p>
+                <p className="text-gray-600">Với 70% thời gian học là thực hành </p>
               </div>
               <div className="flex items-start space-x-3">
                 <div className="w-2 h-2 bg-orange-600 rounded-full mt-2"></div>
-                <p className="text-gray-600">Cơ sở vật chất hiện đại, phòng lab tiên tiến</p>
+                <p className="text-gray-600">Thời gian học chỉ 2 năm với 6 học kỳ, lộ trình học rõ ràng </p>
               </div>
               <div className="flex items-start space-x-3">
                 <div className="w-2 h-2 bg-orange-600 rounded-full mt-2"></div>
-                <p className="text-gray-600">Hỗ trợ việc làm và thực tập tại các doanh nghiệp lớn</p>
+                <p className="text-gray-600">Môi trường học tập năng động, cơ sở vật chất hiện đại </p>
               </div>
             </div>
             
@@ -47,7 +45,7 @@ export function AboutSection() {
               rel="noopener noreferrer" 
               className="inline-block bg-orange-600 text-white px-6 py-3 rounded-lg hover:bg-orange-700 transition-colors"
             >
-              Tìm hiểu thêm về FPT
+              Tìm hiểu thêm về FPT Polytechnic
             </a>
           </div>
           

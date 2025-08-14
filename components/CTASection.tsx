@@ -11,7 +11,7 @@ export function CTASection() {
             Sẵn sàng khám phá tương lai cùng FPT?
           </h2>
           <p className="text-xl mb-8 opacity-90">
-            Hãy để FPT Bee Bot hướng dẫn bạn tìm ra chương trình học phù hợp nhất. 
+            Hãy để Bee FPoly hướng dẫn bạn tìm ra chương trình học phù hợp nhất. 
             Bắt đầu cuộc trò chuyện ngay hôm nay!
           </p>
           
